@@ -27,7 +27,7 @@ long expireTime = accessGrant.getExpireTime();
 >Create kakao template
 
 <pre>
-Kakao kakao = new KakaoTemplate("your access token");
+Kakao kakao = new KakaoTemplate("your access token", "your admin key");
 </pre>
 
 >[User opreation](https://developer.kakao.com/docs/restapi#사용자-관리)
@@ -46,4 +46,10 @@ kakao.storyOperation()
 
 <pre>
 kakao.talkOperation()
+</pre>
+
+>[Push operation](https://developer.kakao.com/docs/restapi#푸시-알림)
+
+<pre>
+kakao.pushOperation()
 </pre>
