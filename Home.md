@@ -24,6 +24,14 @@ String refreshToken = accessGrant.getRefreshToken();
 long expireTime = accessGrant.getExpireTime();
 </pre>
 
+>Get token from refresh token
+
+<pre>
+KakaoConnectionFactory connectionFactory = new KakaoConnectionFactory("your rest api key");
+OAuth2Operations oauthOperation = connectionFactory.getOAuthOperations();
+AccessGrant accessGrant = oauthOperation.refreshAccess("your refresh token", null);
+</pre>
+
 >Create kakao template
 
 <pre>
